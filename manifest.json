@@ -1,0 +1,42 @@
+{
+  "name": "Pravah — Income Streams Tracker",
+  "short_name": "Pravah",
+  "description": "Track and visualise multiple sources of income. Know every stream of your wealth.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf8f3",
+  "theme_color": "#faf8f3",
+  "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "categories": ["finance", "productivity", "business"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add Stream",
+      "short_name": "Add",
+      "description": "Add a new income stream",
+      "url": "./index.html",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "View Insights",
+      "short_name": "Insights",
+      "description": "View income analytics",
+      "url": "./index.html#insights",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
